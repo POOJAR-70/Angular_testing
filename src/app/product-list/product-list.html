@@ -1,0 +1,38 @@
+<div style="margin: 20px;">
+    <h2>Product List</h2>
+    <div style="margin-bottom: 10px;">
+        <input type="text" [(ngModel)]="newProductName" placeholder="Enter product name"/>
+        <input type="text" [(ngModel)]="newProductPrice" placeholder="Enter price "/>
+        <button (click)="addProduct()">Add Product</button>
+    </div>
+
+    <table border="1" cellpadding="5">
+        <thead>
+            <tr>
+                <th>
+                    Id
+                </th>
+                <th>
+                    name
+                </th>
+                <th>
+                    Price
+                </th>
+                <th>
+                    Action
+                </th>
+
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let product of products;let i = index">
+                <td>{{i+1}}</td>
+                <td>{{product.name}}</td>
+                <td>{{product.price}}</td>
+                <td><button (click)="deleteProduct(i)">Delete</button></td>
+            </tr>
+        </tbody>
+
+    </table>
+
+</div>
