@@ -1,0 +1,10 @@
+<h2>Tasks Manager</h2>
+<ul>
+    <li *ngFor="let t of tasks;let i =index" [class.done]="t.completed">
+        {{t.title}}
+        <button (click)="markComplete(i)">Done</button>
+
+    </li>
+</ul>
+<input  [(ngModel)]="newTask" placeholder="enter a task"/>
+<button (click)="addTask()" class="button">Add Task</button>
