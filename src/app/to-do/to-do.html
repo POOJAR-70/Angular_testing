@@ -1,0 +1,11 @@
+<div>
+  <input #todoInput type="text" placeholder="Enter a task" />
+  <button (click)="addToDo(todoInput)">Add</button>
+
+  <ul>
+    <li *ngFor="let item of todos(); let i = index">
+      {{ item }}
+      <button (click)="removeToDo(i)">Remove</button>
+    </li>
+  </ul>
+</div>

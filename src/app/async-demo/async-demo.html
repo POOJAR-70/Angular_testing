@@ -1,2 +1,18 @@
 <p>{{message}}</p>
 <button (click)="updateMsg()">Update</button>
+
+<h1>Rxjs timer operator</h1>
+<div *ngIf="isLoading; else fetchContent">
+    <div class="loading-spinner">
+        Loading...
+
+    </div>
+    <div class="lds-ring">
+        <div> </div>
+        <div> </div>
+        <div> </div>
+        <div> </div>
+
+    </div>
+</div>
+<ng-template #fetchContent><p>{{fetchData}}</p></ng-template>

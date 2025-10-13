@@ -6,11 +6,13 @@ import { TaskManager } from './task-manager/task-manager';
 import { AsyncDemo } from './async-demo/async-demo';
 import { Observable } from 'rxjs';
 import { Demo } from './demo/demo';
+import { PipeOperators } from './pipe-operators/pipe-operators';
+import { ToDo } from './to-do/to-do';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [ProductList,FormsModule,TaskManager,AsyncDemo,Demo],
+  imports: [ProductList,FormsModule,TaskManager,AsyncDemo,Demo,PipeOperators,ToDo],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
